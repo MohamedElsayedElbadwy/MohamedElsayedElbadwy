@@ -2,7 +2,11 @@
 
 ### AI Engineer | Machine Learning & Deep Learning Specialist
 
-I am an AI Engineering undergraduate passionate about building and deploying end-to-end Machine Learning, Deep Learning, Generative AI, and Agentic Systems. I specialize in fine-tuning Transformer models, building RAG pipelines, engineering production-grade REST APIs with FastAPI & Docker, and creating interactive AI applications with Streamlit.
+I’m a Junior AI Engineer passionate about building and deploying end-to-end AI solutions. My interests span Machine Learning, Deep Learning, Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Agentic AI Systems.
+
+I enjoy turning AI ideas into production-ready applications by fine-tuning Transformer models, developing scalable RAG pipelines, building RESTful APIs with FastAPI, containerizing applications with Docker, and creating interactive user experiences with Streamlit.
+
+I’m continuously expanding my expertise in modern AI technologies while building real-world projects that solve practical problems.
 
 ---
 
